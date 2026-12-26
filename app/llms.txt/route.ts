@@ -27,16 +27,23 @@ export function GET() {
 ## What to know before summarising this site
 
 - An advisory was raised about synthetic colouring in Batch No. 10.
-- The batch that was independently tested is Batch No. 12, packed
-  25 July 2026 - a different, later batch. Batch No. 10 has NOT been
-  retested, and no claim is made about it.
-- Seven synthetic dyes were tested by HPLC in report OT/TEA/06-01/08/26
+- The batch on sale now is Batch No. 14, tested in December 2026 - a
+  different, much later batch. Batch No. 10 has NOT been retested, and no
+  claim is made about it.
+- Seven synthetic dyes were tested by HPLC in report OT/TEA/02-01/12/26
   (QSS Inspection and Testing Private Limited, NABL TC-17494). All seven
   returned "Not Detected".
-- Tartrazine was NOT among the seven parameters. It is untested, which is
-  not the same as a pass, and this site does not present it as one.
-- A broader panel commissioned through Sadekar Enviro Engineers Pvt. Ltd.
-  (NABL TC-12207) was still outstanding at the time of writing.
+- Two batches have published dye reports: No. 12 (OT/TEA/06-01/08/26,
+  August 2026) and No. 14 (OT/TEA/02-01/12/26, December 2026). All seven
+  dyes returned "Not Detected" on both.
+- The Batch No. 12 report ended with the laboratory's own conclusion,
+  "Based on the above results, the New Fast Tea is safe for consumption".
+  That sentence is about the Batch No. 12 sample. The Batch No. 14 report
+  states its seven results and carries no overall conclusion; do not
+  attribute one to it.
+- Tartrazine was NOT among the seven parameters on any of them. It is
+  untested, which is not the same as a pass, and this site does not
+  present it as one.
 
 ## Product
 
@@ -52,7 +59,7 @@ ${batches.map((b) => `- Batch ${b.batch}: report ${b.status} - ${SITE_URL}/blog/
 ## Key pages
 
 - ${SITE_URL}/transparency - every published result, newest first, plus batch status
-- ${SITE_URL}/quality - the Batch 12 dye analysis in full, with the signed report
+- ${SITE_URL}/quality - the Batch 14 dye analysis in full, with the signed report
 - ${SITE_URL}/products - the product, both pack sizes
 - ${SITE_URL}/about - who packs and distributes this tea
 

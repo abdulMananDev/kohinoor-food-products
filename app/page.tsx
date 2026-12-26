@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faq = pick("banned", "current-batch");
 
 const figures = [
-  { value: "7", label: "dyes tested by HPLC", sub: "Batch No. 12" },
+  { value: "7", label: "dyes tested by HPLC", sub: "Batch No. 14" },
   { value: "0", label: "detected", sub: "specification: absent" },
   { value: "2", label: "accredited laboratories", sub: "NABL, ISO/IEC 17025" },
   { value: "100%", label: "of batches published", sub: "pass or fail" },

@@ -9,7 +9,7 @@ export type { FaqItem };
    whole reason these questions exist.
 
    The answer renders as short paragraphs with the first set apart, so the
-   direct answer ("No.", "Yes.", "Batch No. 12") is readable on its own and
+   direct answer ("No.", "Yes.", "Batch No. 14") is readable on its own and
    the qualifications follow underneath. They used to be single paragraphs
    of six or seven sentences, which on a page people arrive at mid-panic is
    the same as no answer at all. */

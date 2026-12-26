@@ -41,7 +41,7 @@ export default function TestingIndex() {
       <div className={s.panel} style={{ marginTop: "var(--s7)" }}>
         {batches.length === 0 ? (
           <p className={s.empty}>
-            No batches recorded yet. The published Batch No. 12 analysis is on{" "}
+            No batches recorded yet. The published Batch No. 14 analysis is on{" "}
             <Link href="/quality">the quality page</Link>.
           </p>
         ) : (

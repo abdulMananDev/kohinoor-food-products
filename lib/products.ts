@@ -48,7 +48,7 @@ export const product: Product = {
     { weightGrams: 250, price: 130 },
     { weightGrams: 1000, price: 520 },
   ],
-  batchNumber: "No. 12",
+  batchNumber: "No. 14",
   // 14-digit FSSAI licence, as printed on the pack.
   fssaiLicenseNo: "21521068000013",
   bestBeforeMonths: 9,

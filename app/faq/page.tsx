@@ -49,7 +49,7 @@ export default function Faq() {
           Answers to what people are actually asking, with the batch number
           named in every one of them. Each answer is checkable against{" "}
           <Link href="/quality">the quality page</Link> and{" "}
-          <Link href="/blog/batch-12-results">the Batch No. 12 report</Link>,
+          <Link href="/blog/batch-14-results">the Batch No. 14 report</Link>,
           which are the sources for everything below.
         </p>
       </header>
