@@ -12,7 +12,7 @@
    cannot disagree.
 
    Sourcing: everything here is checkable against /quality and
-   /blog/batch-12-results, except that Batch No. 10 was banned and its stock
+   /blog/batch-14-results, except that Batch No. 10 was banned and its stock
    withdrawn, which was supplied directly by the operator. No date or
    issuing authority is named for the ban because none was supplied. Do not
    add one without a document to cite. */
@@ -35,9 +35,11 @@ export type FaqItem = {
 const QUALITY = { text: "the quality page", href: "/quality" };
 const TRANSPARENCY = { text: "the transparency page", href: "/transparency" };
 const WRITEUP = {
-  text: "the Batch No. 12 write-up",
-  href: "/blog/batch-12-results",
+  text: "the Batch No. 14 write-up",
+  href: "/blog/batch-14-results",
 };
+
+const LEDGER = { text: "the batch ledger", href: "/quality/testing" };
 
 export const faq: FaqItem[] = [
   {
@@ -49,7 +51,7 @@ export const faq: FaqItem[] = [
         "What was banned is Batch No. 10, a single earlier batch. That stock has been withdrawn from the market.",
       ],
       [
-        "The batch on sale now is Batch No. 12, packed on 25 July 2026, after the advisory that concerned Batch No. 10. It was tested by an NABL-accredited laboratory for seven synthetic dyes, and none were detected.",
+        "The batch on sale now is Batch No. 14, tested in December 2026, long after the advisory that concerned Batch No. 10. It was tested by an NABL-accredited laboratory for seven synthetic dyes, and none were detected.",
       ],
     ],
   },
@@ -76,9 +78,14 @@ export const faq: FaqItem[] = [
     id: "current-batch",
     q: "What batch is being sold now?",
     a: [
-      ["Batch No. 12, packed on 25 July 2026."],
+      ["Batch No. 14, Premium Instant Mix Tea."],
       [
-        "It is a later production batch than Batch No. 10, packed after the advisory. It is the batch shipping to shops and households now, and it is the batch the published dye analysis was run on.",
+        "It is a later production batch than Batch No. 10, packed after the advisory. It is the batch shipping to shops and households now, and it is the batch the most recent published dye analysis was run on.",
+      ],
+      [
+        "Batch No. 12 was tested on the same panel in August 2026 and also came back with all seven dyes Not Detected. Every report is listed on ",
+        LEDGER,
+        ".",
       ],
     ],
   },
@@ -87,10 +94,10 @@ export const faq: FaqItem[] = [
     q: "Was the current batch tested?",
     a: [
       [
-        "Yes. Batch No. 12 was tested by QSS Inspection and Testing Private Limited, an NABL-accredited laboratory holding certificate TC-17494 to ISO/IEC 17025:2017.",
+        "Yes. Batch No. 14 was tested by QSS Inspection and Testing Private Limited, an NABL-accredited laboratory holding certificate TC-17494 to ISO/IEC 17025:2017.",
       ],
       [
-        "Seven synthetic dyes were each tested by HPLC against a specification of absent: Sunset Yellow FCF, Brilliant Blue FCF, Carmoisine, Erythrosine, Fast Green FCF, Indigotine (Indigo Carmine) and Ponceau 4R. All seven returned Not Detected, in report OT/TEA/06-01/08/26 dated 11 August 2026.",
+        "Seven synthetic dyes were each tested by HPLC against a specification of absent: Sunset Yellow FCF, Brilliant Blue FCF, Carmoisine, Erythrosine, Fast Green FCF, Indigotine (Indigo Carmine) and Ponceau 4R. All seven returned Not Detected, in report OT/TEA/02-01/12/26 dated 6 December 2026.",
       ],
       [
         "Tartrazine was not among the seven parameters in that report, so it is untested rather than cleared.",
@@ -103,7 +110,7 @@ export const faq: FaqItem[] = [
     a: [
       ["Yes, in full, not as a summary."],
       [
-        "The signed report for Batch No. 12, OT/TEA/06-01/08/26 from QSS Inspection and Testing Private Limited, is published as a PDF on ",
+        "The signed report for Batch No. 14, OT/TEA/02-01/12/26 from QSS Inspection and Testing Private Limited, is published as a PDF on ",
         QUALITY,
         ".",
       ],
@@ -125,7 +132,7 @@ export const faq: FaqItem[] = [
         "The published commitment is that sales of a fresh batch commence only after satisfactory test reports are received from an NABL-accredited laboratory, and where applicable the necessary certification. Every report is published alongside the numbers, whether it passes or fails.",
       ],
       [
-        "A broader panel on Batch No. 12 is also outstanding, commissioned on 6 August 2026 through Sadekar Enviro Engineers Pvt. Ltd. Testing Laboratory, NABL certificate TC-12207, with results stated at the time as expected in 10 to 15 working days. No results from it have been published yet, and they will be published whatever they show.",
+        "Batches No. 12 and No. 14 have each been tested on the seven-dye panel, and both reports are published. On the Batch No. 12 report the laboratory added its own conclusion, that the tea is safe for consumption; the Batch No. 14 report states its seven results without one.",
       ],
     ],
   },
@@ -135,7 +142,7 @@ export const faq: FaqItem[] = [
     a: [
       ["Four places, none of which require taking our word for anything."],
       [
-        "The signed PDF of report OT/TEA/06-01/08/26 is linked in full on ",
+        "The signed PDF of report OT/TEA/02-01/12/26 is linked in full on ",
         QUALITY,
         ", alongside the current batch status.",
       ],
